@@ -5,7 +5,7 @@
     "prepare": "vp config"
   },
   "devDependencies": {
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "typescript": "7.0.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
     "vite-plus": "1.8.0"
@@ -16,7 +16,7 @@
   "devEngines": {
     "packageManager": {
       "name": "bun",
-      "version": "1.4.5",
+      "version": "1.5.0",
       "onFail": "download"
     }
   }
